@@ -1,0 +1,6 @@
+{
+  "name": "Shop Sphere",
+  "description": "A modern, highly polished, fully responsive client-side React e-commerce storefront.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
